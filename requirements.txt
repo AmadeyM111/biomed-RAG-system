@@ -1,0 +1,41 @@
+# PyTorch ecosystem
+torch==2.0.1+cu118
+torchvision
+torchaudio==2.0.2+cu118
+
+# Core ML libraries
+transformers==4.52.4
+accelerate==1.8.1
+bitsandbytes==0.46.0
+sentence-transformers==4.1.0
+
+# LangChain ecosystem
+langchain==0.3.26
+langchain-community==0.3.26
+langchain-huggingface
+langchain-qdrant
+
+# Vector databases
+qdrant-client
+
+# Data handling
+datasets==3.6.0
+numpy==1.26.4
+pandas
+scipy
+scikit-learn
+
+# File system and storage
+fsspec==2025.3.2
+gcsfs==2025.3.2
+
+# Utilities
+tqdm==4.67.1
+notebook
+requests
+tornado
+matplotlib
+
+# Optional extensions
+intel-extension-for-transformers
+gymnasium
